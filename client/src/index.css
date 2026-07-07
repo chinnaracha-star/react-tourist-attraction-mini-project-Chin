@@ -1,0 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap");
+
+* { box-sizing: border-box; }
+html { font-family: "Kanit", sans-serif; color: #252525; background: #fff; }
+body { margin: 0; min-width: 320px; }
+img { display: block; }

@@ -1,0 +1,38 @@
+.app { width: min(1120px, calc(100% - 40px)); margin: 0 auto; padding: 64px 0; }
+.app__header { margin: 0 auto 48px; max-width: 920px; }
+.app__title { margin: 0 0 34px; color: #24a8df; font-family: "Kanit", sans-serif; font-size: 42px; font-weight: 600; text-align: center; }
+.app__message { margin-top: 70px; color: #777; text-align: center; }
+.app__message--error { color: #c0392b; }
+.search-bar { display: grid; grid-template-columns: 180px 1fr; align-items: end; border-bottom: 1px solid #c9c9c9; }
+.search-bar__label { padding-bottom: 10px; color: #555; }
+.search-bar__input { width: 100%; border: 0; outline: 0; padding: 10px; background: transparent; color: #555; font: inherit; text-align: center; }
+.search-bar__input::placeholder { color: #aaa; }
+.trip-list { display: grid; gap: 48px; }
+.trip-card { position: relative; display: grid; grid-template-columns: 370px minmax(0, 1fr); gap: 34px; min-height: 260px; }
+.trip-card__cover { width: 100%; height: 260px; border-radius: 32px; object-fit: cover; }
+.trip-card__content { min-width: 0; padding: 5px 62px 0 0; }
+.trip-card__title { margin: 0 0 4px; font-size: 24px; line-height: 1.35; }
+.trip-card__title a { color: #252525; text-decoration: none; }
+.trip-card__title a:hover { color: #24a8df; }
+.trip-card__description { display: inline; margin: 0; color: #7b7b7b; line-height: 1.7; }
+.trip-card__read-more { margin-left: 5px; color: #24a8df; }
+.trip-card__tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 7px 0 16px; color: #777; font-size: 14px; }
+.trip-card__tag { text-decoration: underline; text-underline-offset: 3px; }
+.photo-gallery { display: flex; gap: 26px; }
+.photo-gallery__image { width: 108px; height: 108px; border-radius: 14px; object-fit: cover; }
+.trip-card__link-button { position: absolute; right: 0; bottom: 0; display: block; width: 48px; height: 48px; border-radius: 50%; overflow: hidden; text-decoration: none; transition: transform 0.2s; }
+.trip-card__link-button:hover { transform: scale(1.08); }
+.trip-card__link-icon { width: 100%; height: 100%; object-fit: cover; }
+
+@media (max-width: 800px) {
+  .app { width: min(100% - 28px, 620px); padding-top: 40px; }
+  .app__title { font-size: 34px; }
+  .search-bar { grid-template-columns: 1fr; }
+  .search-bar__label { font-size: 14px; }
+  .trip-card { grid-template-columns: 1fr; gap: 20px; }
+  .trip-card__cover { height: 250px; }
+  .trip-card__content { padding-right: 0; }
+  .trip-card__link-button { bottom: 0; }
+  .photo-gallery { gap: 12px; padding-right: 56px; }
+  .photo-gallery__image { width: calc((100% - 24px) / 3); height: 90px; }
+}
